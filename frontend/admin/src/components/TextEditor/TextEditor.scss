@@ -1,0 +1,22 @@
+.text-editor-wrapper {
+  width: 600px;
+
+  .rdw-placeholder-optionwrapper {
+    width: 170px;
+  }
+
+  .placeholder-ul{
+    visibility: hidden;
+  }
+  .placeholder-li:hover {
+    background: #F1F1F1;
+  }
+}
+
+.text-editor {
+  min-height: 400px;
+  border: 1px solid #F1F1F1;
+  padding: 10px;
+  border-radius: 2px;
+  background-color: #fff;
+}

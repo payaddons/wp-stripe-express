@@ -1,0 +1,44 @@
+.element-section {
+  &:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  .sidebar {
+    width: 280px;
+    float: left;
+    height: 600px;
+    border: #ccc solid 1px;
+
+    h4 {
+      text-align: center;
+    }
+  }
+
+  .edit-content {
+    padding: 0px 20px;
+    // float: left;
+    position: relative;
+
+    .element-preview {
+      position: absolute;
+      right: 10px;
+      top: 10px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      height: 500px;
+      width: 400px;
+
+      img {
+        width: 400px;
+        background-size: auto;
+      }
+    }
+  }
+}
+
+.payment-form {
+  display: flex;
+  justify-content: space-between;
+}

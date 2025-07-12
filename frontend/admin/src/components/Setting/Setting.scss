@@ -1,0 +1,17 @@
+.setting--container {
+  .form-table {
+    svg.icon {
+      font-size: 20px;
+
+      &:hover {
+        transform: translateY(-1px);
+      }
+    }
+
+    .code {
+      background-color: #ddd;
+      padding: 0 2px;
+      border-radius: 2px;
+    }
+  }
+}

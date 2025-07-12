@@ -1,0 +1,47 @@
+.payment-table--container {
+  .table-header {
+    span { height: 30px;}
+  }
+  th.amount {
+    width: 100px;
+    text-align: right;
+  }
+
+  th.status {
+    width: 100px;
+  }
+
+  .payment-column__price {
+    width: 100px;
+    display: inline-block;
+    text-align: right;
+  }
+
+  span.badge {
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    cursor: initial !important;
+
+    .icon {
+      width: 15px;
+      height: 15px;
+      margin-left: 5px;
+      cursor: initial !important;
+    }
+
+    &.cancel {
+      background-color: #fff3cd;
+    }
+
+    &.success {
+      background-color: #cbf4c9;
+    }
+
+    &.pending {
+      background-color: #e3e8ee
+    }
+  }
+}

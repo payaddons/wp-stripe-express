@@ -1,0 +1,32 @@
+.nav-tab-active {
+  &:hover,
+  &:focus,
+  &:focus:active {
+    box-shadow: none;
+  }
+}
+  
+.form-invalid textarea, .form-invalid textarea:focus {
+  border-color: #dc3232!important;
+  box-shadow: 0 0 2px rgba(204,0,0,.8);
+}
+
+.notice.inline {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30%;
+  top: 10px;
+}
+
+.form-table th {
+  position: relative;
+  .icon-tooltip {
+    position: absolute;
+    right: 0;
+  }
+}
+
+select {
+  width: 25em;
+}

@@ -1,0 +1,41 @@
+.alert-message {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  animation: fade 150ms ease-out;
+  animation-delay: 50ms;
+  animation-fill-mode: forwards;
+  will-change: opacity, transform;
+  text-shadow: none;
+  padding: 10px;
+  border: 0 solid transparent;
+  border-radius: 5px;
+  font-size: 14px;
+  margin: 10px 0px;
+
+  svg.icon {
+    margin-right: 10px;
+    font-size: 20px;
+  }
+
+  &.error {
+    background-color: #ffeaea;
+    color: #d13634;
+    .icon {
+      color: #d13634;
+      fill: #d13634;
+    }
+  }
+  &.success {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    .icon {
+      color: #155724;
+      fill: #155724;
+    }
+  }
+  .message {
+    word-break: break-word;
+  }
+}

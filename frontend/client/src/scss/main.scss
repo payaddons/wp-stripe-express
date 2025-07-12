@@ -1,0 +1,21 @@
+@import './variables.scss';
+
+.stripe-express {
+  display: inline-block;
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+
+  @import './mixins.scss';
+  @import './bootstrap.scss';
+  @import './animation.scss';
+  @import './stripe.scss';
+  @import './common.scss';
+  @import './responsive.scss';
+  @import './wordpress-adapter.scss';
+
+  @import '../components/ContactSection.scss';
+  @import '../components/SubmitButton.scss';
+  // @import '../components/OneTime/NameImage.scss';
+  @import '../components/PaymentFields/PaymentMethodsSection.scss';
+}

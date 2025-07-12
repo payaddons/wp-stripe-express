@@ -1,0 +1,15 @@
+.log--container {
+  .log-header {
+    margin: 10px 0;
+  }
+  .log-content {
+    white-space: pre-line;
+    margin-top: 10px;
+    background-color: #fff;
+    padding: 10px;
+    height: 500px;
+    max-height: 500px;
+    overflow-y: auto;
+    word-break: break-all;
+  }
+}

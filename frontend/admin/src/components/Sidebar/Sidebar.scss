@@ -1,0 +1,62 @@
+@import '../../sass/variables.scss';
+
+.sidebar {
+  .section {
+    margin-bottom: 20px;
+  }
+  .feature {
+    .feature-license {
+      padding: 20px;
+      background-color: #eee;
+
+      &.premium {
+        background-color: #28a745;
+        border-radius: 5px;
+        color: #fff;
+      }
+
+      article {
+        margin-bottom: 20px;
+      }
+
+      .button-upgrade {
+        display: inline-block;
+        font-weight: 400;
+        text-align: center;
+        vertical-align: middle;
+        cursor: pointer;
+        padding: .375rem .75rem;
+        transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+        border: 1px solid $theme-color;
+        background-color: $theme-color;
+        color: #fff;
+        border-radius: 5px;
+
+        text-decoration: none;
+        
+        &:hover {
+          transform: translateY(-1px);
+        }
+      }
+    }
+    li label {
+      display: flex;
+
+      svg {
+        fill: $theme-color;
+        margin-right: 10px;
+      }
+    }
+  }
+
+  .resources {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  .tip {
+    .star {
+      color: #ffc600;
+    }
+  }
+}

@@ -1,0 +1,19 @@
+export enum ELEMENT_TYPE {
+  'ONE_TIME' = 'ONE_TIME',
+  'ONE_TIME_PRODUCT_NAME_IMAGE' = 'ONE_TIME_PRODUCT_NAME_IMAGE',
+  'ONE_TIME_PRODUCT_DONATE' = 'ONE_TIME_PRODUCT_DONATE',
+  'FORM' = 'FORM',
+  'CARD_FORM' = 'CARD_FORM',
+}
+
+export enum ROLE {
+  FREE = 1,
+  PERSONAL = 3,
+  PERFESSIONAL = 7,
+  BUSNIESS = 15,
+}
+
+export enum MODE {
+  LIVE = 'live',
+  TEST = 'test',
+}

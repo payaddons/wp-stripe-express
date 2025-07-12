@@ -1,0 +1,74 @@
+@import "../scss/animation.scss";
+
+button {
+  appearance: none;
+  outline: none;
+  border-style: none;
+
+  &:focus {
+    border-color: inherit;
+    box-shadow: inherit;
+  }
+}
+
+.button-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  width: 100%;
+  height: 40px;
+  background-color: var(--se-button-primary-color);
+  box-shadow: 0 6px 9px rgba(50, 50, 93, 0.06), 0 2px 5px rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 100ms ease-in-out;
+
+  &:active,
+  &:hover {
+    color: #fff;
+    background-color: var(--se-button-primary-hover-color);
+    border-color: var(--se-button-primary-hover-color);
+  }
+
+  &:focus {
+    background-color: var(--se-button-primary-hover-color);
+  }
+
+  &.button-submit--error {
+    transform: translateY(15px);
+  }
+
+  &.button-submit--error:active {
+    transform: scale(0.99) translateY(15px);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    box-shadow: none;
+
+    &:hover,
+    &:active {
+      &.button-success {
+        background-color: #48bb78;
+      }
+    }
+  }
+
+  svg {
+    width: 1.5em;
+    height: 1.5em;
+    margin-right: 1em;
+  }
+
+  &.button-success {
+    background-color: #48bb78;
+    svg {
+      fill: currentColor;
+      display: block;
+      transition: all ease-in 1s;
+    }
+  }
+}

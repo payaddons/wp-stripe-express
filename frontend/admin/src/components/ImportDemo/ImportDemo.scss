@@ -1,0 +1,52 @@
+.import-demo-section {
+  margin-top: 50px;
+
+  flex: 1;
+  margin-right: 30px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+
+  &-header {
+    padding: 20px;
+    border-bottom: 1px solid #dddddd;
+  }
+
+  &-content {
+    .section-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 30px;
+      padding: 10px 0;
+      border-bottom: 1px solid #eeeeee;
+
+      &:last-child {
+        padding-bottom: 30px;
+        border-bottom: none;
+      }
+    }
+  }
+
+  &-footer {
+    padding: 20px;
+    background: #fafafa;
+    border-top: 1px solid #dddddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .checkbox-icon {
+    display: block;
+    width: 32px;
+    height: 32px;
+    border-radius: 16px;
+    background: #64B450;
+
+    img {
+      width: 20px;
+      height: 20px;
+      margin: 6px;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+
+  /*
+  * Stripe Element Override
+  */
+  .StripeElement--webkit-autofill {
+    background: transparent !important;
+  }
+
+  .stripe-element-input {
+    border: 1px solid var(--gray-border);
+    border-radius: var(--radius);
+    padding: 5px 12px;
+    height: 44px;
+    width: 100%;
+    transition: box-shadow 0.2s ease;
+    background: white;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    appearance: none;
+  
+    box-shadow: 0 0 0 0.5px rgba(50,50,93,.1), 0 2px 5px 0 rgba(50,50,93,.1), 0 1px 1.5px 0 rgba(0,0,0,.07);
+  }
+
+  .stripe-element-input__card {
+    padding-top: 12px;
+  }

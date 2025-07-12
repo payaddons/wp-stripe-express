@@ -1,0 +1,41 @@
+.radio-group__table {
+  padding: 0px;
+  margin: 0px;
+  margin-bottom: 20px;
+
+  .radio-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    font-weight: 500;
+    padding: 0 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: .5rem;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: #fff;
+
+    input[type="radio"] {
+      margin-right: 10px;
+    }
+
+    // &:first-child {
+    //   &.radio-item--checked{
+    //     border-top-left-radius: 5px;
+    //     border-top-right-radius: 5px;
+    //   }
+    // }
+    // &:last-child {
+    //   &.radio-item--checked{
+    //     border-bottom-left-radius: 5px;
+    //     border-bottom-right-radius: 5px;
+    //   }
+    // }
+  }
+
+  .radio-item--checked {
+    border: 1px solid var(--se-button-primary-color);
+    color: var(--se-button-primary-color);
+  }
+}

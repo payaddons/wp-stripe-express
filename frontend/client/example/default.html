@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Default Example!</title>
+  <link href="../build/umd/itstripe-elements.min.css" rel="stylesheet" />
+  <link href="../build/umd/themes/itstripe-elements-theme-pink.css" rel="stylesheet" />
+  <!-- <script src="../build/umd/itstripe-elements.min.js"></script> -->
+  <script src="../build/umd/itstripe-elements.js"></script>
+</head>
+
+<body>
+  <div id="example1"></div>
+  <div id="example4"></div>
+  <div id="example2"></div>
+  <div id="example3"></div>
+  <div id="example5"></div>
+</body>
+<script>
+  // Success: http://localhost:8082/example/default.html?client_secret=src_client_secret_f6fYRAiqp0SQa1FnbpSHAvTd&livemode=false&payment_intent=pi_1IJaimIGJeQMSmQVVDcoPGAg&redirect_status=succeeded&source=src_1IJainIGJeQMSmQV6HUnhz7f
+  // Error: http://localhost:8082/example/default.html?client_secret=src_client_secret_f6fYRAiqp0SQa1FnbpSHAvTd&livemode=false&payment_intent=pi_1IIFGzIGJeQMSmQVazbNaGsQ&redirect_status=succeeded&source=src_1IJainIGJeQMSmQV6HUnhz7f
+  const defaultConfig = {
+    apiKey: "pk_test_51HW9l5IGJeQMSmQVCyjedO7qaQ3jB4yGO0pfl1bHtObY4E1jjftmbaP5o1yt7PDxLmw6Hv9Zau5dXg56jUR7RBTX000I5fchQT",
+    baseUrl: 'https://api.itstripe.com/demo/api',
+    amount: 25.00,
+    currency: "usd"
+  };
+
+  const { CheckoutForm, CheckoutCardForm, CheckoutOneTime, AlipayButton, WeChatButton, PaymentRequestButton } = window['itstripe-elements'].default;
+
+  new CheckoutForm({
+    ...defaultConfig,
+    // baseUrl: 'http://localhost:4000/demo/api',
+    buttonLabel: 'Pay Now',
+    methods: ['card', 'alipay', 'wechat', 'Iban'],
+    metadata: {
+      key1: 'value1',
+      key2: 'value2'
+    },
+  }).render(document.getElementById('example1'));
+
+  new AlipayButton({
+    ...defaultConfig,
+  }).render(document.getElementById('example3'));
+
+  new CheckoutCardForm({
+    ...defaultConfig,
+    currency: 'eur',
+  }).render(document.getElementById('example4'))
+
+  const DefaultOneTimeButtontDemo = {
+    ...defaultConfig,
+    type: 'Button',
+    buttonLabel: 'Pay Now',
+    item: {
+      amount: 100,
+      currency: 'eur',
+      name: 'Football',
+      quantity: 2,
+      description: 'this is a very good football',
+      images: ['https://picsum.photos/400/300', 'https://picsum.photos/400/300'],
+    },
+    metadata: {},
+    mode: 'payment', // | 'setup' | 'subscription',
+    billingAddressCollection: 'required',
+    shippingAddressCollection: { allowedCountries: ['US', 'DE', 'GB'] },
+    submitType: 'auto', // | 'book' | 'donate' | 'pay',
+    successUrl: 'https://shop.troyyang.com/success',
+    cancelUrl: 'https://shop.troyyang.com/cancel',
+  }
+
+  new CheckoutOneTime(DefaultOneTimeButtontDemo).render(document.getElementById('example2'))
+
+  new PaymentRequestButton({
+    ...defaultConfig,
+    country: 'US', label: 'Test', buttonHeight: 60
+  }).render(document.getElementById('example5'));
+
+</script>
+
+</html>

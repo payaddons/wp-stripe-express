@@ -1,0 +1,19 @@
+button, 
+button[disabled]:hover, 
+button[disabled]:focus, 
+input[type="button"], 
+input[type="button"][disabled]:hover, 
+input[type="button"][disabled]:focus, 
+input[type="reset"], 
+input[type="reset"][disabled]:hover, 
+input[type="reset"][disabled]:focus, 
+input[type="submit"], 
+input[type="submit"][disabled]:hover, 
+input[type="submit"][disabled]:focus {
+  // padding: 0px;
+  // letter-spacing: initial;
+  // text-transform: initial;
+}
+.col-form-label {
+  overflow-wrap: normal;
+}

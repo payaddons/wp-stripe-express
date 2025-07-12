@@ -1,0 +1,8 @@
+.wp-stripe {
+  @import './variables.scss';
+  @import './bootstrap.scss';
+  @import './wordpress-override.scss';
+  @import './layout.scss';
+  @import './common.scss';
+  @import '../components/BreadCrumb/BreadCrumb.scss';
+}

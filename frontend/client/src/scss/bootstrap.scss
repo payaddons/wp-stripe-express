@@ -1,0 +1,180 @@
+// https://getbootstrap.com/docs/4.0/getting-started/theming/
+// https://getbootstrap.com/docs/3.4/customize/#forms
+
+// // Required
+@import "node_modules/bootstrap/scss/functions";
+@import "node_modules/bootstrap/scss/variables";
+@import "node_modules/bootstrap/scss/mixins";
+
+// // Optional
+// @import "node_modules/bootstrap/scss/reboot";
+// @import "node_modules/bootstrap/scss/type";
+@import "node_modules/bootstrap/scss/grid";
+@import "node_modules/bootstrap/scss/forms";
+// @import "node_modules/bootstrap/scss/buttons";
+// @import "node_modules/bootstrap/scss/button-group";
+// @import "node_modules/bootstrap/scss/input-group";
+
+/**  
+* Reset
+*/
+
+* {
+  box-sizing: border-box;
+  word-break: normal;
+}
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+  -webkit-appearance: button;
+}
+
+input,
+button,
+select,
+optgroup,
+textarea {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+button:focus,
+button:hover {
+  text-decoration: none;
+}
+
+/**  
+* End Reset
+*/
+
+.btn {
+  display: inline-block;
+  font-weight: 400;
+  color: #212529;
+  text-align: center;
+  vertical-align: middle;
+  user-select: none;
+  background-color: transparent;
+  border: 1px solid transparent;
+  padding: 6px 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  border-radius: 4px;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out,
+  border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+
+  &.disabled,
+  &:disabled {
+    pointer-events: none;
+    opacity: .65;
+  }
+}
+
+.btn:hover {
+  color: #212529;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: var(--se-button-primary-color);
+  border-color: var(--se-button-primary-color);
+  &:hover,
+  &:focus {
+    color: #fff;
+    background-color: var(--se-button-primary-hover-color);
+    border-color: var(--se-button-primary-hover-color);
+  }
+}
+
+
+.form-control:focus {
+  @include se-form-control-focus();
+}
+
+/**
+* Input group
+*/
+.input-group {
+  border-radius: 0.25rem;
+  background: #fff;
+  padding: 10px;
+  width: 100%;
+  line-height: 20px;
+  height: 40px;
+  font-size: 14px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  padding: 0;
+
+  input {
+    border-radius: 0;
+  }
+
+  &.active {
+    @include itstripe-form-control-focus();
+
+    &:invalid,
+    &.is-invalid {
+      border-color: #dc3545;
+      box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+    }
+  }
+
+  .input-group-addon {
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f7f7;
+    color: var(--se-button-primary-color);
+    padding: 10px;
+
+    &.prefix {
+      border-top-left-radius: 0.25rem;
+      border-bottom-left-radius: 0.25rem;
+    }
+
+    &.suffix {
+      border-top-right-radius: 0.25rem;
+      border-bottom-right-radius: 0.25rem;
+    }
+  }
+
+  .form-control {
+    border: none;
+    background: transparent !important; // stylelint-disable-line
+
+    &:focus {
+      box-shadow: none;
+    }
+  }
+
+  & > * {
+    height: 38px;
+    font-size: 14px;
+  }
+
+  &.has-error {
+    .input-group-addon {
+      background: rgba(245, 92, 61, 0.2);
+    }
+  }
+}
+
+/**
+* didn't know why need to add these yet
+*/
+.is-invalid~.invalid-feedback,
+.is-invalid~.invalid-tooltip,
+.was-validated :invalid~.invalid-feedback,
+.was-validated :invalid~.invalid-tooltip {
+  display: block;
+}

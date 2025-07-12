@@ -1,0 +1,116 @@
+[
+  {
+    "type": "ONE_TIME_DONATION",
+    "paymentConfig": "{\"item\":{\"amount\":1,\"name\":\"Donate\",\"quantity\":1,\"description\":\"\",\"images\":[]},\"metadata\":{},\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"card\",\"alipay\"],\"buttonLabel\":\"xx\"}",
+    "id": 2,
+    "createAt": 1607050801.233
+  },
+  {
+    "type": "DIGITAL_ALIPAY",
+    "paymentConfig": "{\"theme\":\"pink\",\"amount\":0,\"metadata\":[],\"redirect\":false,\"enableAmountField\":true,\"enablePhoneField\":false,\"buttonTheme\":\"light\",\"buttonSize\":\"md\",\"currency\":\"gbp\"}",
+    "id": 3,
+    "createAt": 1607051132.462
+  },
+  {
+    "type": "FORM",
+    "paymentConfig": "{\"amount\":1,\"methods\":[\"alipay\",\"card\"]}",
+    "id": 4,
+    "createAt": 1607051150.106
+  },
+  {
+    "type": "DIGITAL_PRB",
+    "paymentConfig": "{\"amount\":5,\"label\":\"Total\",\"country\":\"US\",\"buttonType\":\"buy\",\"buttonTheme\":\"dark\",\"buttonHeight\":40}",
+    "id": 5,
+    "createAt": 1607435403.534
+  },
+  {
+    "type": "ONE_TIME_DONATION",
+    "paymentConfig": "{\"item\":{\"amount\":1,\"name\":\"Donate\",\"quantity\":1,\"description\":\"aaa\",\"images\":[]},\"currency\":\"\",\"metadata\":{\"test\":\"aaa\",\"a\":\"aa\"},\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"card\"],\"automaticTax\":false,\"taxBehavior\":\"inclusive\",\"buttonLabel\":\"\"}",
+    "id": 6,
+    "createAt": 1608817102.827
+  },
+  {
+    "type": "SIMPLE_FORM",
+    "paymentConfig": "{\"amount\":1,\"metadata\":{\"aa\":\"bbb\"}}",
+    "id": 7,
+    "createAt": 1608884525.22
+  },
+  {
+    "type": "FORM",
+    "paymentConfig": "{\"amount\":0,\"methods\":[\"alipay\",\"card\",\"wechat\"],\"metadata\":[],\"buttonLabel\":\"\",\"redirect\":false,\"enableAmountField\":true,\"enablePhoneField\":false}",
+    "id": 8,
+    "createAt": 1615623641.096
+  },
+  {
+    "type": "DIGITAL_ALIPAY",
+    "paymentConfig": "{\"amount\":\"10\",\"metadata\":[],\"redirect\":false,\"enableAmountField\":false,\"enablePhoneField\":false}",
+    "id": 9,
+    "createAt": 1615623675.86
+  },
+  {
+    "type": "CHECKOUT_RECURRING_LIST",
+    "paymentConfig": "{\"item\":{\"price\":\"\"},\"metadata\":[],\"mode\":\"subscription\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"buttonLabel\":\"fefe\",\"prices\":[\"price_1IbMBLIGJeQMSmQV5MCB7rNJ\"]}",
+    "id": 13,
+    "createAt": 1633187086.04
+  },
+  {
+    "type": "ONE_TIME_BUTTON",
+    "paymentConfig": "{\"item\":{\"amount\":1,\"name\":\"checkout wechat\",\"quantity\":1,\"description\":\"\",\"images\":[]},\"currency\":\"eur\",\"metadata\":[],\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"card\",\"wechat_pay\",\"alipay\"],\"buttonLabel\":\"\"}",
+    "id": 14,
+    "createAt": 1639644360.279
+  },
+  {
+    "type": "ONE_TIME_BUTTON",
+    "paymentConfig": "{\"item\":{\"price\":\"price_1K7LwHIGJeQMSmQV6BCLSdrd\",\"quantity\":2},\"metadata\":[],\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"alipay\",\"wechat_pay\",\"card\"],\"buttonLabel\":\"\"}",
+    "id": 15,
+    "createAt": 1639805229.734
+  },
+  {
+    "type": "ONE_TIME_BUTTON",
+    "paymentConfig": "{\"item\":{\"amount\":1,\"name\":\"just for test\",\"quantity\":1,\"description\":\"\",\"images\":[]},\"currency\":\"cny\",\"metadata\":[],\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"card\",\"alipay\"],\"buttonLabel\":\"\"}",
+    "id": 16,
+    "createAt": 1641309776.568
+  },
+  {
+    "type": "ONE_TIME_BUTTON",
+    "paymentConfig": "{\"item\":{\"amount\":1,\"name\":\"aaaa\",\"quantity\":1,\"description\":\"\",\"images\":[]},\"currency\":\"cny\",\"metadata\":[],\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"card\",\"wechat_pay\"],\"buttonLabel\":\"\"}",
+    "id": 17,
+    "createAt": 1642433065.732
+  },
+  {
+    "type": "PAYMENT_ELEMENT_FORM",
+    "paymentConfig": "{\"amount\":1,\"methods\":[\"card\",\"alipay\"],\"metadata\":[],\"buttonLabel\":\"\",\"redirect\":false,\"theme\":\"night\"}",
+    "id": 18,
+    "createAt": 1642433158.51
+  },
+  {
+    "type": "ONE_TIME_BUTTON",
+    "paymentConfig": "{\"item\":{\"amount\":1,\"name\":\"abc\",\"quantity\":1,\"description\":\"\",\"images\":[]},\"currency\":\"\",\"metadata\":[],\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"book\",\"paymentMethodTypes\":[\"card\"],\"buttonLabel\":\"\"}",
+    "id": 19,
+    "createAt": 1642433206.26
+  },
+  {
+    "type": "PAYMENT_ELEMENT_FORM",
+    "paymentConfig": "{\"amount\":1,\"methods\":[\"alipay\",\"card\",\"wechat_pay\"],\"metadata\":[],\"buttonLabel\":\"\",\"redirect\":false,\"automaticPaymentMethods\":true,\"theme\":\"stripe\"}",
+    "id": 20,
+    "createAt": 1642512472.372
+  },
+  {
+    "type": "ONE_TIME_BUTTON",
+    "paymentConfig": "{\"item\":{\"amount\":\"5\",\"name\":\"tax test\",\"quantity\":1,\"description\":\"\",\"images\":[],\"taxBehavior\":\"exclusive\"},\"currency\":\"usd\",\"metadata\":[],\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"card\"],\"automaticTax\":true,\"buttonLabel\":\"\",\"taxBehavior\":\"exclusive\"}",
+    "id": 21,
+    "createAt": 1642931925.504
+  },
+  {
+    "type": "ONE_TIME_LINK",
+    "paymentConfig": "{\"item\":{\"amount\":1,\"name\":\"link test\",\"quantity\":1,\"description\":\"\",\"images\":[]},\"currency\":\"usd\",\"metadata\":[],\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"card\",\"alipay\"],\"automaticTax\":false,\"taxBehavior\":\"inclusive\",\"allowPromotionCodes\":false,\"buttonLabel\":\"\"}",
+    "id": 22,
+    "createAt": 1651071053.365
+  },
+  {
+    "type": "ONE_TIME_CF7_REDIRECT",
+    "paymentConfig": "{\"theme\":\"yellow\",\"item\":{\"amount\":1,\"name\":\"test\",\"quantity\":1,\"description\":\"\",\"images\":[]},\"currency\":\"eur\",\"metadata\":[],\"mode\":\"payment\",\"billingAddressCollection\":true,\"shippingAddressCollection\":true,\"submitType\":\"auto\",\"paymentMethodTypes\":[\"card\"],\"automaticTax\":false,\"taxBehavior\":\"inclusive\",\"allowPromotionCodes\":false,\"allowTermsOfService\":false,\"buttonLabel\":\"\"}",
+    "id": 23,
+    "createAt": 1669963724.617
+  }
+]

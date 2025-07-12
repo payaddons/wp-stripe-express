@@ -1,0 +1,60 @@
+@import '../../sass/variables.scss';
+
+.form-table .form-required.form-invalid .text-editor {
+  border-color: #dc3232!important;
+  box-shadow: 0 0 2px rgba(204,0,0,.8);
+}
+
+.email-list--container {
+  table#email-list {
+    thead th {
+      font-weight: bold;
+      &:nth-child(1) {
+        width: 30%;
+      }
+
+      &:nth-child(2) {
+        width: 15%;
+      }
+    }
+
+    a.button {
+      margin-left: 10px;
+    }
+
+    .email-name {
+      display: flex;
+      align-items: center;
+
+      svg {
+        fill: $theme-color;
+      }
+
+      .name {
+        margin-left: 10px;
+        margin-right: 20px;
+        font-size: 14px;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+.email-form {
+  .tips {
+    margin-top: 10px;
+    padding: 5px;
+    background-color: #ddd;
+  }
+
+  .footer-buttons {
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+
+    .left {
+      display: flex;
+      align-items: center;
+    }
+  }
+}

@@ -1,0 +1,87 @@
+@import '../../sass/color.scss';
+
+$tag-xs-height: 14px;
+$tag-sm-height: 18px;
+$tag-height: 24px;
+$tag-lg-height: 30px;
+
+.tag {
+  background: $secondary-90;
+  border-radius: 50px;
+  color: $white;
+  display: inline-flex;
+  height: 24px;
+  align-items: center;
+  padding: 0 8px;
+  min-width: 56px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 14px;
+
+  .tag-text {
+    height: 16px;
+    width: 100%;
+    font-weight: bold;
+    word-break: break-all;
+  }
+
+  &.tag-xs {
+    height: $tag-xs-height;
+    border-radius: $tag-xs-height / 2;
+    padding: 0 6px;
+    font-size: 10px;
+    line-height: 10px;
+    min-width: 36px;
+    .tag-text {
+      height: 10px;
+    }
+  }
+  
+  &.tag-sm {
+    height: $tag-sm-height;
+    border-radius: $tag-sm-height / 2;
+    font-size: 12px;
+    line-height: 12px;
+    .tag-text {
+      height: 13px;
+    }
+  }
+
+  &.green {
+    background-color: $natural-80;
+    color: $grey-100;
+  }
+  &.light-green {
+    background-color: $natural-35;
+    color: $natural-100;
+  }
+  &.red {
+    background-color: $attention-100;
+  }
+  &.light-red {
+    background-color: $attention-55;
+    color: $attention-100;
+  }
+  &.orange {
+    background-color: $brand-100;
+    color: $brand-140;
+  }
+  &.light-orange {
+    background-color: $brand-55;
+    color: $brand-120;
+  }
+  &.blue {
+    background-color: $primary-50;
+  }
+  &.light-blue {
+    background-color: $primary-50;
+    color: $primary-100;
+  }
+  &.purple {
+    background-color: $violet-70;
+  }
+  &.grey {
+    background-color: $grey-40;
+    color: $grey-100;
+  }
+}

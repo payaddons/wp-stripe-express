@@ -1,0 +1,46 @@
+.payment-result {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .status-section {
+    display: flex;
+    align-items: center;
+
+    >div {
+      width: 80%;
+    }
+
+    &.success {
+      color: var(--se-button-primary-color);
+    }
+
+    &.error {
+      color: #d13634;
+    }
+
+    .title {
+      font-size: 24px;
+      font-weight: 400;
+      letter-spacing: 0.3px;
+      // margin-bottom: 10px;
+    }
+
+    .description {
+      opacity: .8;
+    }
+
+    .error-message {
+      font-family: monospace;
+      margin-left: 5px;
+    }
+
+    .icon {
+      fill: currentColor;
+      width: 50px;
+      height: 50px;
+      margin-right: 20px;
+    }
+  }
+}

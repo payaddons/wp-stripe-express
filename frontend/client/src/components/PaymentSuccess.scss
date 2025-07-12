@@ -1,0 +1,33 @@
+.payment-success {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .icon {
+    color: #24b47e;
+    font-size: 5em;
+  }
+
+  &.submitted svg .border,
+  &.submitted svg .checkmark {
+    opacity: 1;
+    stroke-dashoffset: 0 !important;
+  }
+
+  svg .border {
+    stroke: #6b7c93;
+    stroke-dasharray: 251;
+    stroke-dashoffset: 62.75;
+    transform-origin: 50% 50%;
+    transition: stroke-dashoffset 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+    animation: spin 1s linear infinite;
+  }
+
+  svg .checkmark {
+    stroke: #6b7c93;
+    stroke-dasharray: 60;
+    stroke-dashoffset: 60;
+    transition: stroke-dashoffset 0.35s cubic-bezier(0.165, 0.84, 0.44, 1) 0.35s;
+  }
+}

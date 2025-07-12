@@ -1,0 +1,57 @@
+:root {
+  --se-button-primary-color: #007bff;
+  --se-button-primary-hover-color: #0069d9;
+  --se-input-focus-border-color: #80bdff;
+  --se-input-focus-border-ring-color: rgba(128, 189, 255, 0.25);
+}
+
+.stripe-express {
+  &.theme--dark {
+    --se-button-primary-color: #30313d;
+    --se-button-primary-hover-color: #222;
+    --se-input-focus-border-color: #30313d;
+    --se-input-focus-border-ring-color: rgba(48, 49, 61, 0.25);
+  }
+  &.theme--purple {
+    --se-button-primary-color: #7952b3;
+    --se-button-primary-hover-color: #614092;
+    --se-input-focus-border-color: #b695e7;
+    --se-input-focus-border-ring-color: #b695e740;
+  }
+  &.theme--indigo {
+    --se-button-primary-color: #8540f5;
+    --se-button-primary-hover-color: #6610f2;
+    --se-input-focus-border-color: #c29ffa;
+    --se-input-focus-border-ring-color: #c29ffa40;
+  }
+  &.theme--pink {
+    --se-button-primary-color: #d63384;
+    --se-button-primary-hover-color: #ab296a;
+    --se-input-focus-border-color: #efadce;
+    --se-input-focus-border-ring-color: #efadce40;
+  }
+  &.theme--red {
+    --se-button-primary-color: #dc3545;
+    --se-button-primary-hover-color: #b02a37;
+    --se-input-focus-border-color: #f1aeb5;
+    --se-input-focus-border-ring-color: #f1aeb540;
+  }
+  &.theme--orange {
+    --se-button-primary-color: #fd7e14;
+    --se-button-primary-hover-color: #ca6510;
+    --se-input-focus-border-color: #fecba1;
+    --se-input-focus-border-ring-color: #fecba140;
+  }
+  &.theme--yellow {
+    --se-button-primary-color: #ffc107;
+    --se-button-primary-hover-color: #cc9a06;
+    --se-input-focus-border-color: #ffe69c;
+    --se-input-focus-border-ring-color: #ffe69c40;
+  }
+  &.theme--green {
+    --se-button-primary-color: #198754;
+    --se-button-primary-hover-color: #146c43;
+    --se-input-focus-border-color: #a3cfbb;
+    --se-input-focus-border-ring-color: #a3cfbb40;;
+  }
+}

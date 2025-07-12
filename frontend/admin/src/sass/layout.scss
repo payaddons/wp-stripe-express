@@ -1,0 +1,36 @@
+  .main {
+    padding: 20px;
+
+
+    .content {
+      display: flex;
+      position: relative;
+      padding-right: 320px;
+
+      .tab-content {
+        width: 100%;
+      }
+
+      .sidebar {
+        background-color: #fff;
+        border: 1px solid #ccc;
+        padding: 20px;
+        box-sizing: border-box;
+        border-radius: 10px;
+        position: absolute;
+        right: 0;
+        top: 50px;
+        width: 300px;
+      }
+    }
+  }
+
+  .form-footer {
+    input {
+      margin-right: 10px;
+    }
+  }
+
+  .table thead tr th {
+    text-align: left;
+  }

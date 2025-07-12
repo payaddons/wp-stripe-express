@@ -1,0 +1,11 @@
+.setting--container {
+  .form-table {
+    svg.icon {
+      font-size: 20px;
+
+      &:hover {
+        transform: translateY(-1px);
+      }
+    }
+  }
+}

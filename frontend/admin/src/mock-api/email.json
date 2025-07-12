@@ -1,0 +1,53 @@
+{
+  "setting": {
+    "fromName": "aaa",
+    "fromEmail": "ww@tet.com",
+    "baseColor": "#96588a",
+    "textColor": "#3c3c3c",
+    "backgroundColor": "#f7f7f7",
+    "bodyBackgroundColor": "#ffffff"
+  },
+  "emails": [
+    {
+      "id": "wse_email_pay_start",
+      "name": "New payment start",
+      "enabled": false,
+      "recipients": "test@tet.com",
+      "subject": "New Customer Order",
+      "description": "New order emails are sent to chosen recipient(s) when a new order is received.",
+      "type": "html",
+      "jsonContent": "{\"blocks\":[{\"key\":\"cvmcr\",\"text\":\"New payment start\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"color-rgb(35,40,45)\"},{\"offset\":0,\"length\":17,\"style\":\"bgcolor-rgb(241,241,241)\"},{\"offset\":0,\"length\":17,\"style\":\"fontsize-1.3em\"},{\"offset\":0,\"length\":17,\"style\":\"fontfamily--apple-system, system-ui, \\\"Segoe UI\\\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \\\"Helvetica Neue\\\", sans-serif\"}],\"entityRanges\":[],\"data\":{\"text-align\":\"start\"}},{\"key\":\"903er\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+      "htmlContent": "<div id=\"body_content_inner\" style=\"color: #636363; font-family: &quot;Helvetica Neue&quot;, Helvetica, Roboto, Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left;\">\n\t<p style=\"margin: 0 0 16px;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed aliquet diam a facilisis eleifend. Cras ac justo felis. Mauris faucibus, orci eu blandit fermentum, lorem nibh sollicitudin mi, sit amet interdum metus urna ut lacus.</p>\n\t<p style=\"margin: 0 0 16px;\"><a class=\"link\" href=\"#\" style=\"font-weight: normal; text-decoration: underline; color: #96588a;\">Sed sit amet sapien odio</a></p>\n\t<p style=\"margin: 0 0 16px;\">Phasellus quis varius augue. Fusce eu euismod leo, a accumsan tellus. Quisque vitae dolor eu justo cursus egestas. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Sed sit amet sapien odio. Sed pellentesque arcu mi, quis malesuada lectus lacinia et. Cras a tempor leo.</p>\n\t<h2 style=\"color: #96588a; display: block; font-family: &quot;Helvetica Neue&quot;, Helvetica, Roboto, Arial, sans-serif; font-size: 18px; font-weight: bold; line-height: 130%; margin: 0 0 18px; text-align: left;\">Lorem ipsum dolor</h2>\n\t<p style=\"margin: 0 0 16px;\">Fusce eu euismod leo, a accumsan tellus. Quisque vitae dolor eu justo cursus egestas. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Sed sit amet sapien odio. Sed pellentesque arcu mi, quis malesuada lectus lacinia et. Cras a tempor leo.</p>\n</div>"
+    },
+    {
+      "id": "wse_email_pay_success",
+      "name": "Payment success",
+      "enabled": true,
+      "recipients": "test@tet.com",
+      "subject": "test",
+      "type": "html",
+      "jsonContent": "{\"blocks\":[{\"key\":\"88b1p\",\"text\":\"Payment success\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"color-rgb(35,40,45)\"},{\"offset\":0,\"length\":15,\"style\":\"fontsize-1.3em\"}],\"entityRanges\":[],\"data\":{\"margin-left\":\"0px\"}}],\"entityMap\":{}}",
+      "htmlContent": "\"<p style=\\\"margin-left:0px;\\\"><span style=\\\"color: rgb(35,40,45);font-size: 1.3em;\\\">Payment success</span></p>\\n\""
+    },
+    {
+      "id": "wse_email_pay_fail",
+      "name": "Payment failed",
+      "enabled": true,
+      "recipients": "",
+      "subject": "",
+      "type": "html",
+      "jsonContent": "",
+      "htmlContent": ""
+    },
+    {
+      "id": "wse_email_invoice",
+      "name": "Customer invoice",
+      "enabled": true,
+      "recipients": "customer",
+      "subject": "test",
+      "type": "html",
+      "jsonContent": "{\"blocks\":[{\"key\":\"3dja7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+      "htmlContent": "\"<p></p>\\n\""
+    }
+  ]
+}

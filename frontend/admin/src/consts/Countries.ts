@@ -1,0 +1,33 @@
+
+const countries = [
+  { code: 'AU', label: 'Australia', currency: 'AUD'},
+  { code: 'AT', label: 'Austria', currency: 'AUD'},
+  { code: 'BE', label: 'Belgium', currency: 'AUD'},
+  { code: 'BR', label: 'Brazil', currency: 'AUD'},
+  { code: 'CA', label: 'Canada', currency: 'AUD'},
+  { code: 'CN', label: 'China', currency: 'AUD'},
+  { code: 'DK', label: 'Denmark', currency: 'AUD'},
+  { code: 'FI', label: 'Finland', currency: 'AUD'},
+  { code: 'FR', label: 'France', currency: 'AUD'},
+  { code: 'DE', label: 'Germany', currency: 'AUD'},
+  { code: 'HK', label: 'Hong Kong (China)', currency: 'AUD'},
+  { code: 'IE', label: 'Ireland', currency: 'AUD'},
+  { code: 'IT', label: 'Italy', currency: 'AUD'},
+  { code: 'JP', label: 'Japan', currency: 'AUD'},
+  { code: 'LU', label: 'Luxembourg', currency: 'AUD'},
+  { code: 'MY', label: 'Malaysia', currency: 'AUD'},
+  { code: 'MX', label: 'Mexico', currency: 'AUD'},
+  { code: 'NL', label: 'Netherlands', currency: 'AUD'},
+  { code: 'NZ', label: 'New Zealand', currency: 'AUD'},
+  { code: 'NO', label: 'Norway', currency: 'AUD'},
+  { code: 'PL', label: 'Poland', currency: 'AUD'},
+  { code: 'PT', label: 'Portugal', currency: 'AUD'},
+  { code: 'SG', label: 'Singapore', currency: 'AUD'},
+  { code: 'ES', label: 'Spain', currency: 'AUD'},
+  { code: 'SE', label: 'Sweden', currency: 'AUD'},
+  { code: 'CH', label: 'Switzerland', currency: 'AUD'},
+  { code: 'GB', label: 'United Kingdom', currency: 'AUD'},
+  { code: 'US', label: 'United States', currency: 'AUD'},
+]
+
+export default countries;

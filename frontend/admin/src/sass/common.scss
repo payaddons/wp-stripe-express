@@ -1,0 +1,61 @@
+@import './variables.scss';
+
+.icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: -0.15em;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.nav-tab-premium--required {
+  opacity: .3;
+  color: #fff;
+  background-color: $theme-color;
+  display: none;
+}
+
+span.badge {
+  margin-right: 10px;
+  padding: 0px 5px;
+  border-radius: 5px;
+  line-height: 1.5;
+  cursor: pointer;
+
+  &.badge-primary:focus,
+  &.badge-primary:hover {
+    color: #fff;
+    background-color: #0062cc;
+  }
+
+  &.badge-secondary:focus,
+  &.badge-secondary:hover {
+    color: #fff;
+    background-color: #545b62;
+  }
+}
+
+.table-header {
+  margin: 10px 0px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.pagination-container {
+  text-align: center;
+}
+
+.form-table {
+  th label.required:after {
+    content: '*';
+    color: #ff0000;
+    margin-left: 5px;
+  }
+}
+
+.theme-field {
+  .dropdown {
+    display: inline-block;
+    margin-right: 5px;
+  }
+}

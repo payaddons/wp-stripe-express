@@ -1,0 +1,12 @@
+@mixin se-form-control-focus {
+  border-color: var(--se-input-focus-border-color);
+  box-shadow: 0 0 0 0.2rem var(--se-input-focus-border-ring-color);
+}
+
+@mixin itstripe-form-control-focus() {
+  color: --se-input-focus-border-color;
+  background-color: #fff;
+  outline: 0;
+  border-color: var(--se-input-focus-border-color);
+  box-shadow: 0 0 0 0.2rem var(--se-input-focus-border-ring-color);
+}

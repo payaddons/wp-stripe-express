@@ -1,0 +1,44 @@
+
+$natural-100: #0d7d3c;
+$natural-90: #00bd4f;
+
+.plaid-link-button {
+  margin-bottom: 15px;
+}
+
+.plaid-link--connected {
+  
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: rgba($natural-90, 0.98);
+  box-shadow: 0 4px 8px rgba($natural-100, 0.06), 0 16px 20px rgba($natural-100, 0.2);
+  
+  span {
+    display: flex;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    fill: #fff;
+  }
+
+  .link-btn {
+    cursor: pointer;
+    color: #fff;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+}

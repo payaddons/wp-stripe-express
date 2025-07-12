@@ -1,0 +1,33 @@
+{  
+  "extends": [
+      "eslint:recommended", 
+      "plugin:@typescript-eslint/recommended",
+      "plugin:react/recommended",
+      "prettier/@typescript-eslint",
+      "plugin:prettier/recommended"
+  ], 
+  "plugins": [
+      "react",
+      "@typescript-eslint",
+      "prettier"
+  ],
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": {
+      "ecmaVersion": 6,
+      "sourceType": "module"
+  },
+  "env": {
+      "es6":     true,
+      "browser": true,
+      "node":    true,
+      "jest":   true
+  },    
+  "rules": {
+    "react/display-name": "off",
+    "react/prop-types": "off",
+    "prettier/prettier": ["error", { "singleQuote": true }],
+    "@typescript-eslint/camelcase": "off",
+    "@typescript-eslint/no-explicit-any": "off",
+    "@typescript-eslint/explicit-function-return-type": "off"
+  }
+}

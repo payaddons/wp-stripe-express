@@ -1,0 +1,16 @@
+{
+  "mode": "live",
+  "testKey": "aaaaabbb",
+  "testSecret": "bbbbbxxx",
+  "liveKey": "",
+  "liveSecret": "ddddbb",
+  "currency": "eur",
+  "successUrl": "https://demo.itstripe.com/success",
+  "cancelUrl": "https://demo.itstripe.com/cancel",
+  "webhook": "",
+  "webhookSecret": "whsec_js2DtTRSBfmZKXAXFEon4GaGpPUQo3IN",
+  "theme": "orange",
+  "debug": true,
+  "keepData": true,
+  "language": "zh_CN"
+}
