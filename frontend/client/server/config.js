@@ -10,8 +10,8 @@ module.exports = {
     apiVersion: '2019-03-14',
     // Use your test keys for development and live keys for real charges in production.
     // For non-card payments like iDEAL, live keys will redirect to real banking sites.
-    publishableKey: process.env.STRIPE_PUBLISHABLE_KEY || 'pk_test_GKSrs0SB25E1uevZSziYT7Ou',
-    secretKey: process.env.STRIPE_SECRET_KEY || 'sk_test_AgiSQq51WUqtMqAPZqyXUs3x',
+    publishableKey: process.env.STRIPE_PUBLISHABLE_KEY || '',
+    secretKey: process.env.STRIPE_SECRET_KEY || '',
     // Setting the webhook secret is good practice in order to verify signatures.
     // After creating a webhook, click to reveal details and find your signing secret.
     webhookSecret: process.env.STRIPE_WEBHOOK_SECRET,
